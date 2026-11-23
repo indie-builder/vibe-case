@@ -168,7 +168,15 @@
     "message": "404 Not Found: https://raw.githubusercontent.com/layerai/skills/HEAD/skills/layer-art-direction/SKILL.md"
   },
   {
-    "source": "ukvalley/video-editing-skills@video-editor-pro",
+    "source": "jakubkrehel/skills@better-interface",
+    "message": "SKILL.md changed or content missing but AI_GATEWAY_API_KEY is unavailable for Chinese re-enrichment"
+  },
+  {
+    "source": "skills-shell/superpowers@prompt-engineering",
+    "message": "声明依赖被排除的产品或平台：gemini"
+  },
+  {
+    "source": "codepawl/creator-generalist@edit-video",
     "message": "声明依赖被排除的产品或平台：capcut"
   }
 ]

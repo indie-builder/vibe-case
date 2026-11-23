@@ -64,6 +64,7 @@
     "bencium/bencium-marketplace/ui-typography",
     "buyaka/product-manager-skills/storyboard",
     "citypaul/.dotfiles/storyboard",
+    "codepawl/creator-generalist/edit-video",
     "cursor/plugins/why",
     "deanpeters/product-manager-skills/customer-journey-mapping-workshop",
     "deanpeters/product-manager-skills/storyboard",
@@ -108,6 +109,7 @@
     "remotion-dev/skills/remotion-markup",
     "skills-101/superpowers/gpt-image",
     "skills-shell/superpowers/competitor-teardown",
+    "skills-shell/superpowers/prompt-engineering",
     "smixs/visual-skills/image",
     "soultrace-ai/soultrace-skill/soultrace",
     "superdesigndev/superdesign-skill/superdesign",
@@ -900,6 +902,18 @@
       "skillId": "video-storyboard",
       "skillPath": "skills/video-storyboard/SKILL.md",
       "skillsShUrl": "https://skills.sh/skillmedev/motion-video-direction/video-storyboard"
+    },
+    {
+      "repository": "nexu-io/open-design",
+      "skillId": "poster-hero",
+      "skillPath": "plugins/_official/examples/poster-hero/SKILL.md",
+      "skillsShUrl": "https://skills.sh/nexu-io/open-design/poster-hero"
+    },
+    {
+      "repository": "suzheng/k2f",
+      "skillId": "k2f-aesthetic-ms-word",
+      "skillPath": "skills/expert/k2f-aesthetic-ms-word/SKILL.md",
+      "skillsShUrl": "https://skills.sh/suzheng/k2f/k2f-aesthetic-ms-word"
     }
   ]
 }
