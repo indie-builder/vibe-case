@@ -85,6 +85,7 @@
     "inference-sh/skills/customer-persona",
     "inference-sh/skills/storyboard-creation",
     "jacksontai2007/gpt-image-2-prompting-skill/gpt-image-2-prompting",
+    "jakeschincariol/video-production-skills/hyperframes-core",
     "jezweb/claude-skills/ai-image-generator",
     "joeseesun/qiaomu-mondo-poster-design/qiaomu-mondo-poster-design",
     "k-dense-ai/scientific-agent-skills/latex-posters",
@@ -120,6 +121,7 @@
     "tt-a1i/archify/archify",
     "ukvalley/video-editing-skills/video-editor-pro",
     "vibe-motion/skills/disney-animation-rule-skill",
+    "weiduhezi/trackbox-ai/trackbox-gpt-image-prompting",
     "whetspretz/design-sprinter/storyboarder"
   ],
   "sources": [
@@ -914,6 +916,30 @@
       "skillId": "k2f-aesthetic-ms-word",
       "skillPath": "skills/expert/k2f-aesthetic-ms-word/SKILL.md",
       "skillsShUrl": "https://skills.sh/suzheng/k2f/k2f-aesthetic-ms-word"
+    },
+    {
+      "repository": "software-mansion/argent",
+      "skillId": "argent-screenshot-diff",
+      "skillPath": "packages/skills/skills/argent-screenshot-diff/SKILL.md",
+      "skillsShUrl": "https://skills.sh/software-mansion/argent/argent-screenshot-diff"
+    },
+    {
+      "repository": "illyism/seo-skills",
+      "skillId": "customer-journey",
+      "skillPath": "marketing/customer-journey/SKILL.md",
+      "skillsShUrl": "https://skills.sh/illyism/seo-skills/customer-journey"
+    },
+    {
+      "repository": "prateekiiitg56/video-editing-skills",
+      "skillId": "beat-sync",
+      "skillPath": "skills/beat-sync/SKILL.md",
+      "skillsShUrl": "https://skills.sh/prateekiiitg56/video-editing-skills/beat-sync"
+    },
+    {
+      "repository": "visualxintelligence/motion-tools-and-skills",
+      "skillId": "3d-product",
+      "skillPath": "skills/3d-product/SKILL.md",
+      "skillsShUrl": "https://skills.sh/visualxintelligence/motion-tools-and-skills/3d-product"
     }
   ]
 }

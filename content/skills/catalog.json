@@ -146,7 +146,7 @@
       "skillsShUrl": "https://skills.sh/zhouwei713/gpt-image-2-prompting-skill/gpt-image-2-prompting",
       "license": "MIT",
       "commit": "80da4b0364833c1177c525a6f2f9ab4e44e1b8fd",
-      "installs": 95,
+      "installs": 98,
       "contentHash": "0e9471a82acff5d97df1c7e4b796825b751b61cb686c090f4d94e290f2bd3b33"
     }
   },
@@ -366,7 +366,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/visual-hierarchy",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 3069,
+      "installs": 3238,
       "contentHash": "ac1d1d993f4ea681a09a158d65f935acc4b0ffe41fef1e358c3952c524725205"
     }
   },
@@ -439,7 +439,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/journey-map",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2591,
+      "installs": 2727,
       "contentHash": "8462a826ddc0ae73cc43e7dbcfe8f9e243a37158ae9e0804b587a1b6eb85d43f"
     }
   },
@@ -586,7 +586,7 @@
       "skillsShUrl": "https://skills.sh/product-on-purpose/pm-skills/develop-design-rationale",
       "license": "Apache-2.0",
       "commit": "152b175181a7ccba13a46fb1bc6cbcf662ef1dc2",
-      "installs": 838,
+      "installs": 865,
       "contentHash": "853395279e4da6fc4fbbb305544be7b28f65cfb7c24f1b6d558ec07610e99f88"
     }
   },
@@ -661,7 +661,7 @@
       "skillsShUrl": "https://skills.sh/kylezantos/design-motion-principles/design-motion-principles",
       "license": "MIT",
       "commit": "7803a7ccd656281447cf11b9fcc228163bc2e896",
-      "installs": 15071,
+      "installs": 15648,
       "contentHash": "599f42dbf011df38f3fcaf1497533af447d91cf97443b92439455af103c25b2e"
     }
   },
@@ -734,7 +734,7 @@
       "skillsShUrl": "https://skills.sh/iart-ai/motion-design-skills/beat-sync-editing",
       "license": "MIT",
       "commit": "3110f145d92bfbb0d3da88940de6c50225b79bf7",
-      "installs": 6348,
+      "installs": 7910,
       "contentHash": "92118cd6a5821974aa084a9838f263b46ee65fa1f48aaded8e676861f8c2de28"
     }
   },
@@ -909,7 +909,7 @@
       "skillsShUrl": "https://skills.sh/agentara/skills/video-poster-design",
       "license": "MIT",
       "commit": "fbf6496604ff393c8919911ef9596cc2bfaf59b1",
-      "installs": 273,
+      "installs": 278,
       "contentHash": "4441cdbac4128fb00d8201fa9086e7eb100685e7b5dbc992de6d094947ce8370"
     }
   },
@@ -1079,7 +1079,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/critique-visual-hierarchy",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2598,
+      "installs": 2748,
       "contentHash": "e9c210156b5cd6c049922c0ca2ab65dbed96bc3c2d2bfaa0b4b1ea47c89ec4b1"
     }
   },
@@ -2228,7 +2228,7 @@
       "skillsShUrl": "https://skills.sh/phuryn/pm-skills/customer-journey-map",
       "license": "MIT",
       "commit": "a372bee16dc2275e26078ca70a2eb7614ea316f7",
-      "installs": 3409,
+      "installs": 3489,
       "contentHash": "656c0e16318b3b24870065a8eabb8a116b72e47c167472836ce76ea97ec5c75e"
     }
   },
@@ -3011,7 +3011,7 @@
       "skillsShUrl": "https://skills.sh/dylantarre/animation-principles/web-motion-design",
       "license": "MIT",
       "commit": "747c656abe3b3b155552acb24efa2234aa8027fb",
-      "installs": 1525,
+      "installs": 1580,
       "contentHash": "5fd447db3456a1f986850d9cc6caba0c9c800e8161f57faede53c91fa458b194"
     }
   },
@@ -3151,7 +3151,7 @@
       "skillsShUrl": "https://skills.sh/iart-ai/motion-design-skills/animation-principles",
       "license": "MIT",
       "commit": "3110f145d92bfbb0d3da88940de6c50225b79bf7",
-      "installs": 6453,
+      "installs": 8010,
       "contentHash": "21637766f8ae115f427ab086ec903106b3dfa5eac7fdf05d9926e4b557bff892"
     }
   },
@@ -5095,7 +5095,7 @@
       "skillsShUrl": "https://skills.sh/dammyjay93/interface-design/interface-design",
       "license": "MIT",
       "commit": "890d9295acdaf57891a20dc2499abfb4b8529784",
-      "installs": 34530,
+      "installs": 35573,
       "contentHash": "720b31a31276e899fbe3006a33cbfeaceb77a73ba4c27b80d29afd38c8b7b208"
     }
   },
@@ -5167,7 +5167,7 @@
       "skillsShUrl": "https://skills.sh/wshobson/agents/visual-design-foundations",
       "license": "MIT",
       "commit": "47a5dbc3f9c2661c6afb13638f80d4a4d4449040",
-      "installs": 14569,
+      "installs": 14794,
       "contentHash": "0c6970d14f5d5df55c63d1be995205d140489e2d0c39896657fabee6f6a5df84"
     }
   },
@@ -5239,7 +5239,7 @@
       "skillsShUrl": "https://skills.sh/wondelai/skills/refactoring-ui",
       "license": "MIT",
       "commit": "c172996495bed0fcd26896a9416b2093fd7073f0",
-      "installs": 10845,
+      "installs": 11246,
       "contentHash": "d10d15b81aa00f427811741d83ac2bb918aabfae3d4489c751615bdf85e1674c"
     }
   },
@@ -5313,7 +5313,7 @@
       "skillsShUrl": "https://skills.sh/julianoczkowski/designer-skills/information-architecture",
       "license": "Apache-2.0",
       "commit": "fb1f006ba08fb79b424a14844e288bc7a9ddb8a7",
-      "installs": 6364,
+      "installs": 6506,
       "contentHash": "7aad60e5568df242c31c7355543b61e6b65f4d592a5fa3f27a32760826d309e5"
     }
   },
@@ -6525,7 +6525,7 @@
       "skillsShUrl": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/design-system",
       "license": "MIT",
       "commit": "91c193ac059b487d13ce535c7015b021eb71c841",
-      "installs": 57976,
+      "installs": 62395,
       "contentHash": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511"
     }
   },
@@ -7036,7 +7036,7 @@
       "skillsShUrl": "https://skills.sh/wondelai/skills/lean-ux",
       "license": "MIT",
       "commit": "0dea03f507c913801c94516e352e6859116a02d5",
-      "installs": 6092,
+      "installs": 6226,
       "contentHash": "4fe0a10132650ad36bc79676b12c8f58b19035a40ac6587c864387d0f808cf04"
     }
   },
@@ -7108,7 +7108,7 @@
       "skillsShUrl": "https://skills.sh/content-designer/ux-writing-skill/ux-writing",
       "license": "MIT",
       "commit": "a9fba5244645fba26361e15eddb65fd1fec2c87f",
-      "installs": 3357,
+      "installs": 3548,
       "contentHash": "67dda2a5ba7e26f69860e1018a37068ca201735ff8ae98199c143138d91b4550"
     }
   },
@@ -7395,7 +7395,7 @@
       "skillsShUrl": "https://skills.sh/davila7/claude-code-templates/ux-researcher-designer",
       "license": "MIT",
       "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
-      "installs": 1350,
+      "installs": 1352,
       "contentHash": "91e8bcdfd205e3bd954632b7095f8b75ba4f96eef9191771c7e9f7ebaee15c07"
     }
   },
@@ -7677,7 +7677,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/user-flow-diagram",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2898,
+      "installs": 3074,
       "contentHash": "8615b5e64647148b01161f736c9c5f44c2f7484d1b2ff5fe328d07ccdf538449"
     }
   },
@@ -7747,7 +7747,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/experience-map",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2495,
+      "installs": 2615,
       "contentHash": "82eaefeace2ad5e5da0848dc25a4d0de3955e72b9e632a48bf2f1609938e7049"
     }
   },
@@ -7889,7 +7889,7 @@
       "skillsShUrl": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/banner-design",
       "license": "MIT",
       "commit": "d95bdf56698277f3b83d034317984e33e683c66a",
-      "installs": 54351,
+      "installs": 58588,
       "contentHash": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4"
     }
   },
@@ -8029,7 +8029,7 @@
       "skillsShUrl": "https://skills.sh/richhemsley3/claude-design-skills/product-designer",
       "license": "MIT",
       "commit": "1185d0d84974eaed6e927b953243c96754de02b6",
-      "installs": 56,
+      "installs": 57,
       "contentHash": "168098b382e4f300e1329811cafdbf642a1b5884105cdd5b4e636aa5d9e8ce25"
     }
   },
@@ -8101,7 +8101,7 @@
       "skillsShUrl": "https://skills.sh/hktitan/duolingo/duo-design",
       "license": "MIT",
       "commit": "22e1cb4e99d3e4814c0ede3466d5c49aba70d806",
-      "installs": 74,
+      "installs": 78,
       "contentHash": "5fa8d48087d5b93ab57eab65b01691512e0ceff4f89a21493c3782f619eb69cf"
     }
   },
@@ -8171,7 +8171,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/motion-system",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2283,
+      "installs": 2409,
       "contentHash": "fda71131019ef7bac3a009c754a8283677b94362fc85f46bc2e1a5ce9a63d51e"
     }
   },
@@ -8241,7 +8241,7 @@
       "skillsShUrl": "https://skills.sh/dylantarre/animation-principles/presentations",
       "license": "MIT",
       "commit": "747c656abe3b3b155552acb24efa2234aa8027fb",
-      "installs": 772,
+      "installs": 808,
       "contentHash": "873fe71fb258d81effffa7332c61896e6a941c2c3c725df0841537c2fb2626b9"
     }
   },
@@ -8389,7 +8389,7 @@
       "skillsShUrl": "https://skills.sh/calesthio/generative-media-skills/editing-montage",
       "license": "MIT",
       "commit": "d5daa8a23514c2e5b0ef1c9ac6874db632fb7ae7",
-      "installs": 461,
+      "installs": 534,
       "contentHash": "c1cc77a249f5607d11ab4b562a3982dfc61583a5f79dfbcc3755550fcc5cfe1a"
     }
   },
@@ -8461,7 +8461,7 @@
       "skillsShUrl": "https://skills.sh/vibegameengine/video-motion-craft/video-motion-craft",
       "license": "MIT",
       "commit": "c17ab30ee376379c84d84315b886ae4282d7a96c",
-      "installs": 53,
+      "installs": 66,
       "contentHash": "8153bcbec5ffce753093fe17932d11ca10417e137cbe095d3fe818fe1d1d25e4"
     }
   },
@@ -8749,7 +8749,7 @@
       "skillsShUrl": "https://skills.sh/onewave-ai/claude-skills/hyperframes-ad-director",
       "license": "MIT",
       "commit": "d3d09f3b8be156acb5650631448c5cd1e4d2bbf4",
-      "installs": 192,
+      "installs": 206,
       "contentHash": "7992d6a155b90a1d10237cdfed94712da6f8010608ad7c6f5621e472eaf08315"
     }
   },
@@ -8968,7 +8968,7 @@
       "skillsShUrl": "https://skills.sh/aicodedecode/awesome-muse-skills/storyboard-artist",
       "license": "MIT",
       "commit": "cd8831171b2716193633c50d3dcd52ec9ef1d0be",
-      "installs": 13,
+      "installs": 17,
       "contentHash": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7"
     }
   },
@@ -9112,7 +9112,7 @@
       "skillsShUrl": "https://skills.sh/aaron-he-zhu/aaron-marketing-skills/launch-asset-packager",
       "license": "Apache-2.0",
       "commit": "0d0dabf0d130cc77f66ff6bdebe698d36060335e",
-      "installs": 1147,
+      "installs": 1180,
       "contentHash": "9e6e888d7378e857561bc6100211c3184d1d59f3606f8c4199084a0f171aac02"
     }
   },
@@ -9184,7 +9184,7 @@
       "skillsShUrl": "https://skills.sh/hmzbo/animation-skills/remotion",
       "license": "MIT",
       "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
-      "installs": 31,
+      "installs": 56,
       "contentHash": "99e19f7249b6ab42ac038f28f7e13686e122f91c8ab2d54a53701eb49eafc159"
     }
   },
@@ -9330,7 +9330,7 @@
       "skillsShUrl": "https://skills.sh/ukvalley/video-editing-skills/cinematic-reel",
       "license": "Apache-2.0",
       "commit": "3e5cb2e6f3aa39cf62ca53a11cfe33f967e93813",
-      "installs": 15,
+      "installs": 17,
       "contentHash": "28a20baf1b66ca8ad154733527d23aa05cd3b4eb9ead9a2f6ce11e037039fabe"
     }
   },
@@ -9400,7 +9400,7 @@
       "skillsShUrl": "https://skills.sh/skillmedev/motion-video-direction/video-storyboard",
       "license": "MIT",
       "commit": "7b6bc15d11e92177dc5b93f100feae9d1e0f9a89",
-      "installs": 25,
+      "installs": 33,
       "contentHash": "4ee11ef202a7efe6af4c186a37fcbe51861a88588401273bdb79922db553a608"
     }
   },
@@ -9465,7 +9465,7 @@
       "skillsShUrl": "https://skills.sh/nexu-io/open-design/poster-hero",
       "license": "Apache-2.0",
       "commit": "e6da01e998d3ddbb3b3a51c44c0864be2ca87f6c",
-      "installs": 3025,
+      "installs": 3113,
       "contentHash": "77a1839c78352c42ecb6a9dab916aff6efcf40e69ebe74836c4ca4c370b2a206"
     }
   },
@@ -9537,8 +9537,294 @@
       "skillsShUrl": "https://skills.sh/suzheng/k2f/k2f-aesthetic-ms-word",
       "license": "Apache-2.0",
       "commit": "722e0f570069a0dd1fa6b27ec24f12f636acdf7e",
-      "installs": 6205,
+      "installs": 6222,
       "contentHash": "61809a7a719c3f25de28c1b2598adf722419cf99680661b6bfd160adad95d019"
+    }
+  },
+  {
+    "id": "argent-screenshot-diff",
+    "slug": "argent-screenshot-diff",
+    "status": "active",
+    "category": "visual",
+    "categoryLabel": "视觉设计",
+    "title": {
+      "zhCN": "argent-screenshot-diff",
+      "sourceEN": "argent-screenshot-diff",
+      "aliases": [
+        "1. Role",
+        "2. When To Use",
+        "3. Deterministic Flow"
+      ]
+    },
+    "summary": {
+      "zhCN": "这个 Skill 用于：Compare saved or live app screenshots via `screenshot-diff`. Use when checking visual regressions, before/after UI diffs, layout, typography, or rendering changes.",
+      "sourceEN": "Compare saved or live app screenshots via `screenshot-diff`. Use when checking visual regressions, before/after UI diffs, layout, typography, or rendering changes."
+    },
+    "content": {
+      "sourceEN": "## 1. Role\n\nUse `screenshot-diff` as supporting visual evidence for UI QA and visual regression checks. It highlights pixel-visible change or stability; it does not replace visual inspection, accessibility/component-tree state, frame/attribute checks, logs, network evidence, or app behavior. Its description covers the input combinations, physical-iPhone captures and the result.\n\nDo not use screenshot diffing for tap-coordinate discovery. Use `describe` to find targets first.\n\n## 2. When To Use\n\n- Required for explicit \"UI regression test\", \"visual regression test\", \"screenshot diff\", \"compare screenshots\", or \"before/after visual comparison\" requests, unless stable comparable screenshots cannot be produced.\n- Good fit when the expected result is pixel-visible, or when the risk is an unintended visual regression outside the exact element changed.\n- Poor fit when the result is better verified structurally: state changes, navigation existence, accessibility tree contents, console/network behavior, or unit tests.\n- Poor fit when dynamic content, unpausable animation, timestamps, ads, random data, or missing baseline/current screenshots would make the comparison noisy or meaningless.\n\n## 3. Deterministic Flow\n\n1. Navigate to the known-good state. Capture the baseline before the relevant interaction or before editing whenever feasible.\n2. Save a baseline PNG with `screenshot` using `scale: 1.0` and `includeImageInContext: false`, so the full-size image stays out of context; keep the returned `path`. Use normal downscaled screenshots for everything else. Images of different sizes return `dimension_mismatch` and are not compared, so keep one baseline per device model.\n3. Perform the interaction, apply the code change and navigate to the state under test, after the app reloads or rebuilds.\n4. Call `screenshot-diff` with that `baselinePath`, `captureCurrent: true`, `udid`, and `outputDir`. If both images are already saved, pass `currentPath` instead of `captureCurrent`.\n5. Inspect the summary and artifact paths, then combine the diff with normal visual inspection and any structural/runtime evidence needed for the assertion.",
+      "zhCN": "## 1. Role\n\nUse `screenshot-diff` as supporting visual evidence for UI QA and visual regression checks. It highlights pixel-visible change or stability; it does not replace visual inspection, accessibility/component-tree state, frame/attribute checks, logs, network evidence, or app behavior. Its description covers the input combinations, physical-iPhone captures and the result.\n\nDo not use screenshot diffing for tap-coordinate discovery. Use `describe` to find targets first.\n\n## 2. When To Use\n\n- Required for explicit \"UI regression test\", \"visual regression test\", \"screenshot diff\", \"compare screenshots\", or \"before/after visual comparison\" requests, unless stable comparable screenshots cannot be produced.\n- Good fit when the expected result is pixel-visible, or when the risk is an unintended visual regression outside the exact element changed.\n- Poor fit when the result is better verified structurally: state changes, navigation existence, accessibility tree contents, console/network behavior, or unit tests.\n- Poor fit when dynamic content, unpausable animation, timestamps, ads, random data, or missing baseline/current screenshots would make the comparison noisy or meaningless.\n\n## 3. Deterministic Flow\n\n1. Navigate to the known-good state. Capture the baseline before the relevant interaction or before editing whenever feasible.\n2. Save a baseline PNG with `screenshot` using `scale: 1.0` and `includeImageInContext: false`, so the full-size image stays out of context; keep the returned `path`. Use normal downscaled screenshots for everything else. Images of different sizes return `dimension_mismatch` and are not compared, so keep one baseline per device model.\n3. Perform the interaction, apply the code change and navigate to the state under test, after the app reloads or rebuilds.\n4. Call `screenshot-diff` with that `baselinePath`, `captureCurrent: true`, `udid`, and `outputDir`. If both images are already saved, pass `currentPath` instead of `captureCurrent`.\n5. Inspect the summary and artifact paths, then combine the diff with normal visual inspection and any structural/runtime evidence needed for the assertion."
+    },
+    "whenToUse": [
+      "需要应用这个 Skill 的方法时",
+      "希望把方法转换为可复用案例时"
+    ],
+    "workflow": [
+      "理解用户目标",
+      "按 Skill 方法完成任务",
+      "检查并交付结果"
+    ],
+    "outputs": [
+      "结构化方法说明",
+      "可复制的案例 Prompt"
+    ],
+    "dependencies": [],
+    "riskNotes": [],
+    "cases": [
+      {
+        "id": "argent-screenshot-diff-argent-screenshot-diff-1",
+        "title": "argent-screenshot-diff 案例 1",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 argent-screenshot-diff 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      },
+      {
+        "id": "argent-screenshot-diff-argent-screenshot-diff-2",
+        "title": "argent-screenshot-diff 案例 2",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 argent-screenshot-diff 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      }
+    ],
+    "source": {
+      "repository": "software-mansion/argent",
+      "skillPath": "packages/skills/skills/argent-screenshot-diff/SKILL.md",
+      "githubUrl": "https://github.com/software-mansion/argent",
+      "skillsShUrl": "https://skills.sh/software-mansion/argent/argent-screenshot-diff",
+      "license": "Apache-2.0",
+      "commit": "eb7163afb29cd09a2d784f78f33cc51cdd9e8edb",
+      "installs": 32469,
+      "contentHash": "1b542882b5aefa2e0a3862dc4c1e9c3bacfc9da44b5513028c1899e639f8e326"
+    }
+  },
+  {
+    "id": "customer-journey",
+    "slug": "customer-journey",
+    "status": "active",
+    "category": "visual",
+    "categoryLabel": "视觉设计",
+    "title": {
+      "zhCN": "customer-journey",
+      "sourceEN": "customer-journey",
+      "aliases": [
+        "Customer journey",
+        "Process",
+        "Output"
+      ]
+    },
+    "summary": {
+      "zhCN": "这个 Skill 用于：Map how customers discover, evaluate, and choose a product across Google, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms, using the 5-stage awareness journey. Use when the user asks about search intent, AI SEO prompts, discoverability, buyer journeys, awareness stages, or what content to create for a brand, website, or keyword list.",
+      "sourceEN": "Map how customers discover, evaluate, and choose a product across Google, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms, using the 5-stage awareness journey. Use when the user asks about search intent, AI SEO prompts, discoverability, buyer journeys, awareness stages, or what content to create for a brand, website, or keyword list."
+    },
+    "content": {
+      "sourceEN": "# Customer journey\n\nMap how a product's buyers discover, compare, and choose across search engines, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms (Reddit, YouTube, LinkedIn). Created by [MagicSpace SEO](https://magicspace.agency) for the [AI SEO Course](https://magicspace.agency/courses/ai-seo).\n\n## Process\n\nWhen given a brand, screenshots, website, or keywords:\n\n1. **Analyze the context.** Understand what they do and who they serve. Default to B2B SaaS unless told otherwise.\n2. **Research lightly.** Use web search to understand the intent behind the keywords and the current SERP.\n3. **Map the 5-stage awareness journey:**\n   - Unaware\n   - Problem-Aware\n   - Solution-Aware\n   - Product-Aware\n   - Most Aware\n4. **For each stage, provide:**\n   - User mindset\n   - 3–5 natural prompts users might type into ChatGPT-style tools or search engines\n   - Content strategy recommendations\n\n## Output\n\n- Clean markdown with a heading per stage.\n- Prompts should sound like real people typing, not keyword lists.\n- Ask a clarifying question only when the product or audience is unclear.",
+      "zhCN": "# Customer journey\n\nMap how a product's buyers discover, compare, and choose across search engines, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms (Reddit, YouTube, LinkedIn). Created by [MagicSpace SEO](https://magicspace.agency) for the [AI SEO Course](https://magicspace.agency/courses/ai-seo).\n\n## Process\n\nWhen given a brand, screenshots, website, or keywords:\n\n1. **Analyze the context.** Understand what they do and who they serve. Default to B2B SaaS unless told otherwise.\n2. **Research lightly.** Use web search to understand the intent behind the keywords and the current SERP.\n3. **Map the 5-stage awareness journey:**\n   - Unaware\n   - Problem-Aware\n   - Solution-Aware\n   - Product-Aware\n   - Most Aware\n4. **For each stage, provide:**\n   - User mindset\n   - 3–5 natural prompts users might type into ChatGPT-style tools or search engines\n   - Content strategy recommendations\n\n## Output\n\n- Clean markdown with a heading per stage.\n- Prompts should sound like real people typing, not keyword lists.\n- Ask a clarifying question only when the product or audience is unclear."
+    },
+    "whenToUse": [
+      "需要应用这个 Skill 的方法时",
+      "希望把方法转换为可复用案例时"
+    ],
+    "workflow": [
+      "A：nalyze the context.** Understand what they do and who they serve. Default to B2B SaaS unless told otherwise.",
+      "R：esearch lightly.** Use web search to understand the intent behind the keywords and the current SERP.",
+      "M：ap the 5-stage awareness journey:**",
+      "- Unaware",
+      "- Problem-Aware",
+      "- Solution-Aware",
+      "- Product-Aware"
+    ],
+    "outputs": [
+      "结构化方法说明",
+      "可复制的案例 Prompt"
+    ],
+    "dependencies": [],
+    "riskNotes": [],
+    "cases": [
+      {
+        "id": "customer-journey-customer-journey-1",
+        "title": "customer-journey 案例 1",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 customer-journey 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      },
+      {
+        "id": "customer-journey-customer-journey-2",
+        "title": "customer-journey 案例 2",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 customer-journey 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      }
+    ],
+    "source": {
+      "repository": "illyism/seo-skills",
+      "skillPath": "marketing/customer-journey/SKILL.md",
+      "githubUrl": "https://github.com/Illyism/seo-skills",
+      "skillsShUrl": "https://skills.sh/illyism/seo-skills/customer-journey",
+      "license": "MIT",
+      "commit": "77c0febc9b675a19661550151839a55166c01f39",
+      "installs": 1345,
+      "contentHash": "8773ef59598a698f82dd9e9d044da52e1d090a108acd2c505a123cc96695f683"
+    }
+  },
+  {
+    "id": "beat-sync",
+    "slug": "beat-sync",
+    "status": "active",
+    "category": "visual",
+    "categoryLabel": "视觉设计",
+    "title": {
+      "zhCN": "beat-sync",
+      "sourceEN": "beat-sync",
+      "aliases": [
+        "Beat sync",
+        "1. Analyse the music",
+        "2. Pick the song window",
+        "3. Build the grid and place events"
+      ]
+    },
+    "summary": {
+      "zhCN": "这个 Skill 用于：Sync an edit to music - beat, downbeat and onset detection with librosa, building a beat grid, choosing a song window, placing cuts, flashes, text and zooms on hits, speed ramps and velocity time-maps, measuring cut timing from a reference reel, and verifying every cut lands on the beat frame. Use for any music-driven edit (reels, montages, velocity edits, music videos, trailers, promos).",
+      "sourceEN": "Sync an edit to music - beat, downbeat and onset detection with librosa, building a beat grid, choosing a song window, placing cuts, flashes, text and zooms on hits, speed ramps and velocity time-maps, measuring cut timing from a reference reel, and verifying every cut lands on the beat frame. Use for any music-driven edit (reels, montages, velocity edits, music videos, trailers, promos)."
+    },
+    "content": {
+      "sourceEN": "# Beat sync\n\nScripts in `scripts/`:\n- `beats.py MUSIC --out beats.json [--start S --end E]` — tempo, beats, downbeat guess, strong onsets (hits), RMS energy per second.\n- `timemap.py` — build a variable-speed time-map (speed ramps) and render it frame-by-frame with ffmpeg.\n\n## 1. Analyse the music\n\n```bash\npython beats.py song.mp3 --out edit/beats.json\n```\nOutputs `tempo`, `beats` (s), `downbeats` (every 4th beat from the strongest phase), `hits` (strong onsets: snare/kick/drops), `energy` per 0.5 s.\n\nReading the result:\n- Beat period `P = 60 / BPM`. At 30 fps one beat at 120 BPM = 15 frames.\n- **Hits are not always beats.** Vocal accents, risers ending, drops. For \"edit audio\" trends the cut points are the hits, not the metronome.\n- librosa can lock to half or double tempo. Sanity check: typical pop 90-130 BPM, trap 130-160 (often felt as half time), EDM 120-128, phonk 130-150. If the detected grid feels wrong in a frame-grab test, halve/double.\n- Energy curve finds the drop/chorus: biggest RMS jump after a quiet section.\n\n## 2. Pick the song window\n\n- Short-form: 7-20 s. Start the window **on a downbeat** and end on a downbeat or the end of a phrase (4 or 8 bars).\n- Put the strongest visual on the drop. If the drop is at 12 s in the song and you want it 3 s into the reel, the window starts at 9 s.\n- Trending sounds on Instagram/TikTok: the in-app sound starts at a fixed point. If the final post will use the in-app sound, align your edit to that start point, and export a version with the reference audio as a guide.\n- Fade music in 10-50 ms (avoid click) unless the window starts on a transient, and out over 0.3-1.5 s, or end on a hard hit.\n\n## 3. Build the grid and place events\n\n```python\nfps = 30\nfr = lambda t: round(t * fps)           # snap every event to the nearest frame\nU = beat_period / 2                     # sub-beat unit (8th notes) if the song is busy\n```\n- **Cuts**: on beats for flow, on hits for impact. Cutting every beat is exhausting; cut every 2 or 4 beats and use every-beat cuts only for bursts (2-4 s) before the drop.\n- **Anticipation**: a cut placed 1-2 frames **before** the beat feels tighter on phones (audio latency + perception). Test both and choose consistently.\n- **Flashes / shakes / zoom punches**: on hits, 2-6 frames, decaying.\n- **Text**: word appears on the vocal syllable or on the beat; hold at least 0.4 s per word for single words, ~0.25 s/word for lines read in rhythm.\n- **Change of speed / effect**: on downbeats or drops.\n- Keep a table (`timing.json`) of every event with its musical reason; the build script reads it.\n\n## 4. Speed ramps (velocity)\n\nA speed ramp is a time-map `src_t = f(out_t)`. Build it from segments with eased speed:\n\n```python\n# speed curve: 1x ... ramps to 4x between hits ... back to 0.3x on the hit\nsegments = [(out_start, out_end, speed_start, speed_end, ease)]\n```\n- Ease the speed with smoothstep/cubic in and out; an instant 1x→4x jump looks like a glitch.\n- Slow (0.2-0.5x) **on** the hit, fast (2-5x) **between** hits. The hit frame itself shows the key action (impact, turn, look).\n- Slow sections need high-fps sources or frame interpolation (`minterpolate`, Resolve Speed Warp, RIFE).\n- Add motion blur in fast parts (`tmix=frames=3` or frame-blend in the time-map renderer) to avoid strobing.\n- Real case: overhead desk shot, camera-move parts kept at 1x, static parts at 5.6x, every speed change on a strong hit; an optical-flow pass (OpenCV LK + RANSAC similarity) located the camera moves automatically (see `motion-tracking`).\n\n`timemap.py` renders a time-map by pulling the right source frame for every output frame (with optional frame blending) — exact and simpler than chaining setpts filters.\n\n## 5. Matching a reference reel's timing\n\n1. Download/obtain the reference; extract its audio.\n2. Detect its cuts: `ffmpeg -i ref.mp4 -vf \"select='gt(scene,0.3)',showinfo\" -f null - 2>&1 | grep pts_time`.\n3. Detect beats on its audio; express each cut as a beat index or offset → that is the rhythm template.\n4. Measure text on/off times by stepping frames (1/30 s precision) around changes.\n5. Rebuild with your footage on the same grid (see `reference-matching`).\n\n## 6. Verify\n\n- Scene-detect the render; every cut time × fps should equal its planned frame (±0).\n- Overlay a click track on beats in a debug render (`aevalsrc` sine bursts) and grab frames at hits.\n- You cannot listen: report the numbers (planned vs measured cut frames), and ask the user to check by ear.",
+      "zhCN": "# Beat sync\n\nScripts in `scripts/`:\n- `beats.py MUSIC --out beats.json [--start S --end E]` — tempo, beats, downbeat guess, strong onsets (hits), RMS energy per second.\n- `timemap.py` — build a variable-speed time-map (speed ramps) and render it frame-by-frame with ffmpeg.\n\n## 1. Analyse the music\n\n```bash\npython beats.py song.mp3 --out edit/beats.json\n```\nOutputs `tempo`, `beats` (s), `downbeats` (every 4th beat from the strongest phase), `hits` (strong onsets: snare/kick/drops), `energy` per 0.5 s.\n\nReading the result:\n- Beat period `P = 60 / BPM`. At 30 fps one beat at 120 BPM = 15 frames.\n- **Hits are not always beats.** Vocal accents, risers ending, drops. For \"edit audio\" trends the cut points are the hits, not the metronome.\n- librosa can lock to half or double tempo. Sanity check: typical pop 90-130 BPM, trap 130-160 (often felt as half time), EDM 120-128, phonk 130-150. If the detected grid feels wrong in a frame-grab test, halve/double.\n- Energy curve finds the drop/chorus: biggest RMS jump after a quiet section.\n\n## 2. Pick the song window\n\n- Short-form: 7-20 s. Start the window **on a downbeat** and end on a downbeat or the end of a phrase (4 or 8 bars).\n- Put the strongest visual on the drop. If the drop is at 12 s in the song and you want it 3 s into the reel, the window starts at 9 s.\n- Trending sounds on Instagram/TikTok: the in-app sound starts at a fixed point. If the final post will use the in-app sound, align your edit to that start point, and export a version with the reference audio as a guide.\n- Fade music in 10-50 ms (avoid click) unless the window starts on a transient, and out over 0.3-1.5 s, or end on a hard hit.\n\n## 3. Build the grid and place events\n\n```python\nfps = 30\nfr = lambda t: round(t * fps)           # snap every event to the nearest frame\nU = beat_period / 2                     # sub-beat unit (8th notes) if the song is busy\n```\n- **Cuts**: on beats for flow, on hits for impact. Cutting every beat is exhausting; cut every 2 or 4 beats and use every-beat cuts only for bursts (2-4 s) before the drop.\n- **Anticipation**: a cut placed 1-2 frames **before** the beat feels tighter on phones (audio latency + perception). Test both and choose consistently.\n- **Flashes / shakes / zoom punches**: on hits, 2-6 frames, decaying.\n- **Text**: word appears on the vocal syllable or on the beat; hold at least 0.4 s per word for single words, ~0.25 s/word for lines read in rhythm.\n- **Change of speed / effect**: on downbeats or drops.\n- Keep a table (`timing.json`) of every event with its musical reason; the build script reads it.\n\n## 4. Speed ramps (velocity)\n\nA speed ramp is a time-map `src_t = f(out_t)`. Build it from segments with eased speed:\n\n```python\n# speed curve: 1x ... ramps to 4x between hits ... back to 0.3x on the hit\nsegments = [(out_start, out_end, speed_start, speed_end, ease)]\n```\n- Ease the speed with smoothstep/cubic in and out; an instant 1x→4x jump looks like a glitch.\n- Slow (0.2-0.5x) **on** the hit, fast (2-5x) **between** hits. The hit frame itself shows the key action (impact, turn, look).\n- Slow sections need high-fps sources or frame interpolation (`minterpolate`, Resolve Speed Warp, RIFE).\n- Add motion blur in fast parts (`tmix=frames=3` or frame-blend in the time-map renderer) to avoid strobing.\n- Real case: overhead desk shot, camera-move parts kept at 1x, static parts at 5.6x, every speed change on a strong hit; an optical-flow pass (OpenCV LK + RANSAC similarity) located the camera moves automatically (see `motion-tracking`).\n\n`timemap.py` renders a time-map by pulling the right source frame for every output frame (with optional frame blending) — exact and simpler than chaining setpts filters.\n\n## 5. Matching a reference reel's timing\n\n1. Download/obtain the reference; extract its audio.\n2. Detect its cuts: `ffmpeg -i ref.mp4 -vf \"select='gt(scene,0.3)',showinfo\" -f null - 2>&1 | grep pts_time`.\n3. Detect beats on its audio; express each cut as a beat index or offset → that is the rhythm template.\n4. Measure text on/off times by stepping frames (1/30 s precision) around changes.\n5. Rebuild with your footage on the same grid (see `reference-matching`).\n\n## 6. Verify\n\n- Scene-detect the render; every cut time × fps should equal its planned frame (±0).\n- Overlay a click track on beats in a debug render (`aevalsrc` sine bursts) and grab frames at hits.\n- You cannot listen: report the numbers (planned vs measured cut frames), and ask the user to check by ear."
+    },
+    "whenToUse": [
+      "需要应用这个 Skill 的方法时",
+      "希望把方法转换为可复用案例时"
+    ],
+    "workflow": [
+      "理解用户目标",
+      "按 Skill 方法完成任务",
+      "检查并交付结果"
+    ],
+    "outputs": [
+      "结构化方法说明",
+      "可复制的案例 Prompt"
+    ],
+    "dependencies": [],
+    "riskNotes": [
+      "原 Skill 包含 Shell 或命令执行说明；站内仅解析内容，不执行原始命令。"
+    ],
+    "cases": [
+      {
+        "id": "beat-sync-beat-sync-1",
+        "title": "beat-sync 案例 1",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 beat-sync 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      },
+      {
+        "id": "beat-sync-beat-sync-2",
+        "title": "beat-sync 案例 2",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 beat-sync 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      }
+    ],
+    "source": {
+      "repository": "prateekiiitg56/video-editing-skills",
+      "skillPath": "skills/beat-sync/SKILL.md",
+      "githubUrl": "https://github.com/Prateekiiitg56/video-editing-skills",
+      "skillsShUrl": "https://skills.sh/prateekiiitg56/video-editing-skills/beat-sync",
+      "license": "MIT",
+      "commit": "9ddbe4f9df4391a6ee496e1814778154fa12b0bc",
+      "installs": 10,
+      "contentHash": "3539415dd2bb63af13b45b520644283a281622254e01fb7420944da18213f218"
+    }
+  },
+  {
+    "id": "3d-product",
+    "slug": "3d-product",
+    "status": "active",
+    "category": "visual",
+    "categoryLabel": "视觉设计",
+    "title": {
+      "zhCN": "3d-product",
+      "sourceEN": "3d-product",
+      "aliases": [
+        "Product animation: a prompt and a reference → finished sequences (Octane or Cycles)",
+        "Run it end to end (the one-shot recipe)",
+        "Rules over every stage",
+        "0 · Brief intake and research"
+      ]
+    },
+    "summary": {
+      "zhCN": "这个 Skill 用于：A one-shot pipeline for hardware product films in Blender, from a prompt and a reference (a design patent, photos, a video, CAD) to finished, graded sequences - a setup probe that picks the best hardware and engine, research first, the film's intention, modelling from drawings and photos, materials as designed, lived-in or studio environments, grey-box lighting, compositions with a measured compositional analysis, shot list and script together, FIRST/KEY/LAST frames, motion and the animatic, production readiness, an Octane or a Cycles production path run unattended by a plain-shell supervisor, sound design and music, DaVinci Resolve finishing and film emulation, and review on FigJam and a synced folder; every stage measured and gated, and the scene kept light from the first build against a budget. Use it whenever the user wants to concept, model, render, light, compose, storyboard, animate, film or finish a physical product (devices, audio gear, lamps, lenses, appliances) - product shots, packshots, CAD-to-render, patents or drawings, launch films, teasers, camera moves, renders that look CG, lived-in or studio sets, kit assets, scene weight, VRAM and render-time budgets, Cycles or Octane settings, render nodes, overnight renders, labels and printed graphics, sound design, music and the mix, grading, grain, film emulation and delivery - even if they don't say \"3d-product\".",
+      "sourceEN": "A one-shot pipeline for hardware product films in Blender, from a prompt and a reference (a design patent, photos, a video, CAD) to finished, graded sequences - a setup probe that picks the best hardware and engine, research first, the film's intention, modelling from drawings and photos, materials as designed, lived-in or studio environments, grey-box lighting, compositions with a measured compositional analysis, shot list and script together, FIRST/KEY/LAST frames, motion and the animatic, production readiness, an Octane or a Cycles production path run unattended by a plain-shell supervisor, sound design and music, DaVinci Resolve finishing and film emulation, and review on FigJam and a synced folder; every stage measured and gated, and the scene kept light from the first build against a budget. Use it whenever the user wants to concept, model, render, light, compose, storyboard, animate, film or finish a physical product (devices, audio gear, lamps, lenses, appliances) - product shots, packshots, CAD-to-render, patents or drawings, launch films, teasers, camera moves, renders that look CG, lived-in or studio sets, kit assets, scene weight, VRAM and render-time budgets, Cycles or Octane settings, render nodes, overnight renders, labels and printed graphics, sound design, music and the mix, grading, grain, film emulation and delivery - even if they don't say \"3d-product\"."
+    },
+    "content": {
+      "sourceEN": "# Product animation: a prompt and a reference → finished sequences (Octane or Cycles)\n\nA tested pipeline (Blender 5.2, Octane 31.10, DaVinci Resolve Studio 21.1) written as general principles: every stage\nsays what works, what it measures, the gate before moving on and what the user sees; detail lives in `references/`.\nKeep your own worked examples, measurements and tools in a study-notes folder outside the skill and reuse them (see\n\"Keeping the skill alive\"). History: `references/changelog.md`; failures: `references/traps.md`.\n\n## Run it end to end (the one-shot recipe)\nInput: a prompt and a reference. Output: graded sequences (Octane or Cycles), review videos in a synced review\nfolder, stills on FigJam.\n★ = the user decides; agents stop and wait there. Everything else is gated by measurement and shown as a checkpoint.\n\n| # | Stage | Measured gate before moving on | The user sees |\n|---|---|---|---|\n| 0 | Brief intake + research | coverage matrix, conflicts register, regime targets; nature + lead element | brief + reference sheet, ≤ 60 min |\n| 0.5 | Probe the setup | `setup.json`, bench seconds per host and rung, `budget.json` | the setup and the recommendation |\n| 1 | **Intention** | feature × pose × model-support table; target length by arithmetic | ★ go / redirect |\n| 2 | Modelling | overlay, photo-match and held-out residuals; mesh QA; 0 undeclared overlaps in every pose; weight line | overlay + photo-match sheets |\n| 3 | Materials + textures | swatches by number, patch ratios, albedo bands, closest-framing check; material cost line | swatch + audit sheets |\n| 4 | Environment: location or studio | causality, 0 visible overlaps, albedo + silhouette audits, realism manifest; set in core on budget | previs sheet with its numbers |\n| 5 | Lighting, grey box first | reads in every state on real product materials; convergence record per state | light-state sheet |\n| 6 | Engines, kernels, settings | matched noise at the noise target, temporal metrics, archetype per state, costed output spec | speed / quality table |\n| 7 | **Compositions, shots and script, together** (a loop) | compositional analysis on every comp; every source cross-referenced | ★ stamps comps each round; ★ locks the shot list |\n| 8 | FIRST / KEY / LAST | analysis + CoC + reads + manifest read-back + independent audit + main's check | per-act sheets |\n| 9 | Motion, animatic and final cut | motion QA, analysis re-run on every moved frame, edit gate | ★ approves the animatic and the cut |\n| 9.5 | **Sound and music** | events on their frames, key/tuning/tempo, loudness steps and entries | ★ picks the music by ear; ★ approves the lock |\n| 10 | Production readiness | weight in budget, renderer memory in core, per-shot sampling swept, estimate written | the machine-time estimate |\n| 11 | Production render: Octane or Cycles path | FKL in the final engine level-checked vs approved; counts, jump scan | ★ explicit \"go\" per act |\n| 12 | Finishing | frames match their numpy twins, grain re-measured after encode, version stamped | graded clips |\n| 13 | Review + delivery | videos in the review folder, stills on the board, Resolve project, full paths | the finished film |\n\nStage 1 sets the intention every later stage serves. Stages 2–6 build the product and its world once, **light from the\nfirst file**; 7–9 decide the film at preview cost (compositions first, then the frames, then the motion and the cut);\n9.5 builds the sound on the near-final cut while 10–12 spend the machine time. A fix loops back one stage, not to the\nstart. Orchestration (`orchestration.md`: roles, briefs, user gates, permissions, status) runs through all of it.\n**Roles, not machines:** stage 0.5 finds what fills each role: the *workstation* (scenes, jobs, previews, boards),\n*render nodes* (throughput), *shared storage*, the *finishing host*. One machine can hold all of them.\n\n## Rules over every stage\n- **Research first, paired with reference images** (`research-protocol.md`): parallel background tracks, URLs + what\n  to measure in each image, evidence tags, TL;DR first. Research sets hypotheses; renders decide.\n- **Measure every stage.** Each stage ends with a measured record: numbers against stated pass values, the tool or\n  method, and a sheet; its reference holds a **Measure and gate** section. The eye still decides (verdicts are\n  semantic), but after the numbers, never instead of them. A gate that a user note breaks is reported with a fix.\n- **Light from the start** (`scene-optimisation.md` §0). Stage 0.5 writes `budget.json` from the smallest render card\n  and the machine-time budget. Every 3D stage (modelling, materials, environment, lighting) writes a weight line for\n  what it built (`scripts/scene_weight.py --budget`) and fixes outliers where they are made: heavy assets, textures\n  above their role, distinct shader programs, emitters that light nothing, lights that don't converge. Stage 10 only\n  verifies. Why: weight found at production can't be replaced; measured, one never-framed prop held 46 % of a scene's\n  triangles, out-of-core frames ran ~18× slower, and lamps redesigned for noise after approval changed approved looks.\n- **Fast feedback loops, vital** (`fast-feedback.md`): a visible result within 30–60 min, a checkpoint every 1–2 h, a\n  machine-time budget before anything runs. Climb the cost ladder: 640 px clay → 960×540 → 1:1 crops → full res only\n  to confirm; one frame → FIRST/KEY/LAST → one shot → all shots. **Deliver the first complete build at once.**\n- **Only what works.** Failures are one-line \"don't\"s or live in `traps.md`. Comfy and AI image passes are out (in\n  testing they bent the scene and invented content); AI music is in (stage 9.5).\n- **Version up, never overwrite** (models, generators, caches, looks): copy → edit the copy → new versioned outputs →\n  CHANGES.md last. Never alter the user's originals or delete shot files. **A change request versions up the approved\n  file and changes only what the note targets**, first proving the start reproduces the approved frame (`editing.md`).\n- **Always 32-bit float EXR (ZIP), scene-linear, a light group per emitter**; review JPGs and MP4s derive from them.\n- **Set render settings completely, every time** (both engines): reset to defaults, apply one complete spec, read it\n  back, log its hash with every frame. A saved scene keeps whatever was last set (measured: frames ran to the cap).\n- **Render intent, not age:** the factory finish and factory-new geometry; dust and wear only as a switch, off.\n- **The user's notes are hard requirements**; keep extra shots (no note ≠ rejected); \"scrap\" = move on, keep the files.\n- **Prove the plumbing, predict then measure, look before you judge:** a known chart and a deliberate 4× change through\n  any new pipeline; numerical twins; captions corrected to what the image shows; before/after proofs in the light that\n  reveals the change, with a difference map.\n- **Review surfaces:** videos to a synced review folder (iCloud Drive or similar; one shallow folder per review\n  section, nothing else there), stills and sheets to the FigJam board, every deliverable reported with its full local\n  path in its own code block. User photos and\n  third-party images are private reference: never on a board or artifact.\n\n---\n\n## 0 · Brief intake and research\n**Why.** Every later choice follows from what the product *is*; research has changed products before a single render.\n**Do.**\n1. Name the product's nature in one sentence and pick the **lead element** that proves it (`elements.md` §11).\n2. Identify the product and its variants: one row per reference (what, variant, use, resolution), deduplicated by md5\n   (`reference-detailing.md` §1). A patent PDF: ask before downloading. Footage: frames at ~1 fps into one library.\n3. Launch the research tracks in one message (`research-protocol.md` template, each with a budget and a 30–45 min\n   TL;DR): P1 identity and specs, P2 details and materials, P3 story, light and photographic references with measured\n   targets, R1 *features* (signature functions as shot ideas, plus model gaps). Reference video: `/analyze-youtube`,\n   then measure frames. Run stage 0.5 with the brief so budgets are in measured seconds.\n4. Open the study folder (THINKING.md, STATUS.md, research/, checkpoints/) and a FigJam board (`figjam-board.md`).\n**Measure** (`research-protocol.md` Measure and gate): a reference-coverage matrix (part × view × variant); a conflicts\nregister, each with how it will be decided; a targets table per light regime measured on references.\n**Gate.** Nature + lead element; variant table; matrix, register and targets; every hero part has ≥ 2 independent\nsources or a labelled estimate; a one-page brief (problem, object, ritual, promise). **Show.** The brief, the reference\nsheet, the nature sentence.\n\n## 0.5 · Probe the setup\n**Why.** Pick the best setup available, not an assumed one, and set the budgets everything is built to.\n**Do.**\n1. `python3 ~/.claude/skills/3d-product/scripts/probe_setup.py --out <study>/setup.json [--deep] [--bench]\n   [--priority realism|speed]`: reads `~/.config/3d-product/site.json` (example `scripts/site.example.json`) and probes\n   read-only in ~4–7 s: GPUs, Blender, Octane, Resolve or the numpy look chain, ffmpeg, nodes over ssh, shares, link.\n2. Read the recommendation: the finals path (Octane when a node has the add-on and a server and the brief needs light\n   through glass; Cycles otherwise), node, GPUs per frame, preview host and ladder, finishing host, storage, notes.\n3. Bench each rung once (the probe times one local clay frame; time the others into the setup notes), record the\n   user's per-project constraints, and write **`budget.json`** (`scripts/budget.example.json`; keys in\n   `scene-optimisation.md` §0). A node running another project's queue counts as missing. No node: all roles local.\n**Don't:** install, restart or kill anything to make a probe pass. **Gate** (`site-profile-example.md` Measure and\ngate): every role filled or marked missing; bench seconds and `budget.json` written. **Show.** Setup, seconds, budget.\n\n## 1 · Intention\n**Why.** The author's rule: \"overall intention should be first\". What the film is for and says decides the light, the scale, the\nsubjects and the story; every later composition and shot must serve it.\n**Do.** Write it at the top of THINKING.md; the shot list opens with it.\n1. **What the film is for and says:** audience and channel, the claim in one sentence (the product's nature as a film),\n   the feeling, how it ends, what it must never imply (the honesty filter, `environments.md` §1).\n2. **The story seed** (`shots-and-script.md` §2): the format, a logline, one line per act, the target length (planned\n   shots × the format's measured average shot length; 15 s ≈ 8 shots; a ~2 min ritual ≈ 25–30 shots).\n3. **The light arc:** named light states, one per shot; if time passes, a monotonic schedule on edit time (`lighting.md`\n   §9) with each transition marked by a shot (`transition-shots.md`).\n4. **The feature table** (`shots-and-script.md` §0): feature → the poses and product states that show it → whether the\n   model supports each → shot ideas. Gaps and stage-0 conflicts become stage-2 work items.\n5. A new, designed product: brief → design tokens → physics first (optics, caustics, OKLCH, Beer–Lambert;\n   `hard-surface.md`, `glass-light.md`).\n**Gate.** The intention fits a short paragraph; every feature has a supported pose or a named gap keyed to its shots.\n**Show.** ★ The intention, logline, light arc and feature table; the user may redirect.\n\n## 2 · Modelling\n**Why.** For a real product the photographs are the judge; a pixel offset is a model error until proven otherwise. The\ntessellation is what renders, and what is built here is carried by every later frame.\n**Do.** Measuring and the envelope may start with stage 0; detail budget, poses and hero tessellation wait for ★ 1.\n1. **Sources by authority** (`patent-to-model.md` §0): supplied CAD → the maker's drawings → press orthographics →\n   design patents → camera-solved photos and footage → judgement. One verified scale, `MEASURE.md`; build123d B-rep,\n   **one named solid per part**; overlay QA by HLR on every figure (median ≤ 0.4 mm, p90 ≤ 3 mm); specs you did not fit\n   must close. **Hold one source out** and validate on it.\n2. Detail from references (`reference-detailing.md`): D-tracks, patch part by part, variants as generator flags (each\n   exported and gated, never mixed); **camera-match** each useful photo (4–10 px rms); every number tagged with its\n   source; a labelled estimate (value ± uncertainty, the measurement that would settle it) where evidence ends.\n3. New products: representation by part type (`hard-surface.md`), the zebra tunnel on every hero surface.\n4. Moving parts as rigid groups posed about real axes, poses solved from constraints (scan, bisect, check the branch).\n   **The pose matrix** (`patent-to-model.md` §6): every group's poses × the others' states, plus every pose the shot\n   list adds; residuals, clearances, designed contact, carried parts at distance 0. Nothing floats.\n5. Secondary forms (`manufacturing-variation.md`): levels 0/1/2 as baked mesh data, level 0 default; propose a level\n   from a strip-light A/B; the user confirms it on FKL frames.\n6. **Keep it light while you build** (`patent-to-model.md` §7): tessellate by screen need (chord ≤ ¼ px at the part's\n   closest framing; glass ≤ 0.05 mm; unseen faces coarse), instance repeats, static parts static (modifiers applied, no\n   shape keys or drivers), UVs at build with prints in their own UV layer, one rest pose + a pivots file, collections\n   by role. **Publish one engine-agnostic master per version** (§8): manifest, validation report, importer.\n**Measure** (`patent-to-model.md` Measure and gate; `hard-surface.md` §2b): overlay and camera-match rms, held-out\nresidual, size gate, **mesh QA** (normal error p99 ≤ 0.5°, slivers < 5 % on gloss, no leaning poles), overlap volume\nper part pair (declared embeds listed), the pose matrix, a weight line against `budget.json`.\n**Gate.** 0 undeclared overlaps in every matrix cell (absolute on a first build; \"no new\" only between versions);\nresiduals and clearances in tolerance; contact where designed; mesh QA clean; every variant gated; weight in budget or\neach outlier decided. **Show.** Overlay and photo-match sheets (private if they hold user photos), fix crops, the weight.\n\n## 3 · Materials and textures\n**Why.** Realism is light, not texture; but every component must still be the right physical material, as designed,\nat a cost the final engine can carry.\n**Do.** (`reference-detailing.md` §6, §6b)\n1. Measure each part on the photos (colour lit/shadow, highlight width, texture rms and feature size at a known mm/px),\n   then **calibrate on swatches** under the photo's light, one variable per swatch, **passed by number** (grazing and\n   head-on inside the photo's spread).\n2. **Audit every identifiable component** (→ `MATERIAL_AUDIT.md`), props too. Where a reference frame exists, **audit\n   by patch ratios** (render/reference, scene-linear, same look) and diagnose each miss as environment, light or\n   material before changing anything.\n3. **Albedo from a cited source or a measured photo mean**, never a name or a brightening chain (kit libraries measured\n   2–3× off both ways). Judge every mottle and bump at the **closest planned framing**, two seeds.\n4. Intent, not age: separate design finish from wear; age layer `dust=0` by default.\n5. Prints and labels traced from photos, not drawn, mapped through the print UV layer; relief for macro-visible marks.\n   New graphics: `graphics-labels.md`. Patterned materials follow the object's construction (per-part UVs by the real\n   pattern direction, true scale, consecutive leaves; stripe-card and shimmer checks).\n6. **Keep it light** (§6b): texture size by role, greyscale maps single-channel, procedurals from a few shared\n   parameterised groups (measured: 124 distinct converted shaders → 29 shared cut sampling ~25 %), bake what the final\n   engine converts badly, emission only where a light is meant.\n7. **Silhouette detail is displacement** (brick, stone, tile at corners): a bump never changes an outline; derive the\n   map from the albedo, judge it at the corner in the shot's light (engine settings: `/octane`, if installed); record it in the realism manifest.\n8. Glass: every transparent layer listed and checked per light state; roughness is a per-state trade (`glass-light.md`\n   §5). **Don't:** a Base Color tint on glass (use volume absorption).\n**Measure** (`reference-detailing.md` Measure and gate): swatches, patch ratios, albedo vs target, the two-seed check,\nthe glass layer list, a **material cost line** (texture MB, distinct procedural graphs, glass layers, emitters).\n**Gate.** Patches within ~±10 % or a written cause; albedo within ~×1.3 of target; every component checked in writing.\nA material change after stage 5 re-runs the light-state sheet. **Show.** Swatch and audit sheets with their numbers.\n\n## 4 · Environment: location or studio\n**Why.** A set that can't explain itself reads as CG; the product without its system breaks causality faster than any\nmaterial flaw. A set built heavy can't be trimmed light later: the weight is in what the camera and reflections see.\n**Choose the branch** (claim first, `environments.md` §1): **LOCATION** when the claim is the product in its life (a\nfilm whose light marks time, a storyboard in one place); **STUDIO** when it is the object alone (packshots, launch\nabstraction, glass and optics demos); both → build the location, shoot studio sets from the same model; **NATURE** →\n**/3d-nature**, then stage 5.\n**LOCATION** (`alive-environments.md`, every time, even for \"just add an environment\"):\n1. The set bible: who, what just happened, the time stack, region, palette lock, 3–5 materials, exclusions, a wear map;\n   orient the room for the light you want. Research paired with measured refe",
+      "zhCN": "# Product animation: a prompt and a reference → finished sequences (Octane or Cycles)\n\nA tested pipeline (Blender 5.2, Octane 31.10, DaVinci Resolve Studio 21.1) written as general principles: every stage\nsays what works, what it measures, the gate before moving on and what the user sees; detail lives in `references/`.\nKeep your own worked examples, measurements and tools in a study-notes folder outside the skill and reuse them (see\n\"Keeping the skill alive\"). History: `references/changelog.md`; failures: `references/traps.md`.\n\n## Run it end to end (the one-shot recipe)\nInput: a prompt and a reference. Output: graded sequences (Octane or Cycles), review videos in a synced review\nfolder, stills on FigJam.\n★ = the user decides; agents stop and wait there. Everything else is gated by measurement and shown as a checkpoint.\n\n| # | Stage | Measured gate before moving on | The user sees |\n|---|---|---|---|\n| 0 | Brief intake + research | coverage matrix, conflicts register, regime targets; nature + lead element | brief + reference sheet, ≤ 60 min |\n| 0.5 | Probe the setup | `setup.json`, bench seconds per host and rung, `budget.json` | the setup and the recommendation |\n| 1 | **Intention** | feature × pose × model-support table; target length by arithmetic | ★ go / redirect |\n| 2 | Modelling | overlay, photo-match and held-out residuals; mesh QA; 0 undeclared overlaps in every pose; weight line | overlay + photo-match sheets |\n| 3 | Materials + textures | swatches by number, patch ratios, albedo bands, closest-framing check; material cost line | swatch + audit sheets |\n| 4 | Environment: location or studio | causality, 0 visible overlaps, albedo + silhouette audits, realism manifest; set in core on budget | previs sheet with its numbers |\n| 5 | Lighting, grey box first | reads in every state on real product materials; convergence record per state | light-state sheet |\n| 6 | Engines, kernels, settings | matched noise at the noise target, temporal metrics, archetype per state, costed output spec | speed / quality table |\n| 7 | **Compositions, shots and script, together** (a loop) | compositional analysis on every comp; every source cross-referenced | ★ stamps comps each round; ★ locks the shot list |\n| 8 | FIRST / KEY / LAST | analysis + CoC + reads + manifest read-back + independent audit + main's check | per-act sheets |\n| 9 | Motion, animatic and final cut | motion QA, analysis re-run on every moved frame, edit gate | ★ approves the animatic and the cut |\n| 9.5 | **Sound and music** | events on their frames, key/tuning/tempo, loudness steps and entries | ★ picks the music by ear; ★ approves the lock |\n| 10 | Production readiness | weight in budget, renderer memory in core, per-shot sampling swept, estimate written | the machine-time estimate |\n| 11 | Production render: Octane or Cycles path | FKL in the final engine level-checked vs approved; counts, jump scan | ★ explicit \"go\" per act |\n| 12 | Finishing | frames match their numpy twins, grain re-measured after encode, version stamped | graded clips |\n| 13 | Review + delivery | videos in the review folder, stills on the board, Resolve project, full paths | the finished film |\n\nStage 1 sets the intention every later stage serves. Stages 2–6 build the product and its world once, **light from the\nfirst file**; 7–9 decide the film at preview cost (compositions first, then the frames, then the motion and the cut);\n9.5 builds the sound on the near-final cut while 10–12 spend the machine time. A fix loops back one stage, not to the\nstart. Orchestration (`orchestration.md`: roles, briefs, user gates, permissions, status) runs through all of it.\n**Roles, not machines:** stage 0.5 finds what fills each role: the *workstation* (scenes, jobs, previews, boards),\n*render nodes* (throughput), *shared storage*, the *finishing host*. One machine can hold all of them.\n\n## Rules over every stage\n- **Research first, paired with reference images** (`research-protocol.md`): parallel background tracks, URLs + what\n  to measure in each image, evidence tags, TL;DR first. Research sets hypotheses; renders decide.\n- **Measure every stage.** Each stage ends with a measured record: numbers against stated pass values, the tool or\n  method, and a sheet; its reference holds a **Measure and gate** section. The eye still decides (verdicts are\n  semantic), but after the numbers, never instead of them. A gate that a user note breaks is reported with a fix.\n- **Light from the start** (`scene-optimisation.md` §0). Stage 0.5 writes `budget.json` from the smallest render card\n  and the machine-time budget. Every 3D stage (modelling, materials, environment, lighting) writes a weight line for\n  what it built (`scripts/scene_weight.py --budget`) and fixes outliers where they are made: heavy assets, textures\n  above their role, distinct shader programs, emitters that light nothing, lights that don't converge. Stage 10 only\n  verifies. Why: weight found at production can't be replaced; measured, one never-framed prop held 46 % of a scene's\n  triangles, out-of-core frames ran ~18× slower, and lamps redesigned for noise after approval changed approved looks.\n- **Fast feedback loops, vital** (`fast-feedback.md`): a visible result within 30–60 min, a checkpoint every 1–2 h, a\n  machine-time budget before anything runs. Climb the cost ladder: 640 px clay → 960×540 → 1:1 crops → full res only\n  to confirm; one frame → FIRST/KEY/LAST → one shot → all shots. **Deliver the first complete build at once.**\n- **Only what works.** Failures are one-line \"don't\"s or live in `traps.md`. Comfy and AI image passes are out (in\n  testing they bent the scene and invented content); AI music is in (stage 9.5).\n- **Version up, never overwrite** (models, generators, caches, looks): copy → edit the copy → new versioned outputs →\n  CHANGES.md last. Never alter the user's originals or delete shot files. **A change request versions up the approved\n  file and changes only what the note targets**, first proving the start reproduces the approved frame (`editing.md`).\n- **Always 32-bit float EXR (ZIP), scene-linear, a light group per emitter**; review JPGs and MP4s derive from them.\n- **Set render settings completely, every time** (both engines): reset to defaults, apply one complete spec, read it\n  back, log its hash with every frame. A saved scene keeps whatever was last set (measured: frames ran to the cap).\n- **Render intent, not age:** the factory finish and factory-new geometry; dust and wear only as a switch, off.\n- **The user's notes are hard requirements**; keep extra shots (no note ≠ rejected); \"scrap\" = move on, keep the files.\n- **Prove the plumbing, predict then measure, look before you judge:** a known chart and a deliberate 4× change through\n  any new pipeline; numerical twins; captions corrected to what the image shows; before/after proofs in the light that\n  reveals the change, with a difference map.\n- **Review surfaces:** videos to a synced review folder (iCloud Drive or similar; one shallow folder per review\n  section, nothing else there), stills and sheets to the FigJam board, every deliverable reported with its full local\n  path in its own code block. User photos and\n  third-party images are private reference: never on a board or artifact.\n\n---\n\n## 0 · Brief intake and research\n**Why.** Every later choice follows from what the product *is*; research has changed products before a single render.\n**Do.**\n1. Name the product's nature in one sentence and pick the **lead element** that proves it (`elements.md` §11).\n2. Identify the product and its variants: one row per reference (what, variant, use, resolution), deduplicated by md5\n   (`reference-detailing.md` §1). A patent PDF: ask before downloading. Footage: frames at ~1 fps into one library.\n3. Launch the research tracks in one message (`research-protocol.md` template, each with a budget and a 30–45 min\n   TL;DR): P1 identity and specs, P2 details and materials, P3 story, light and photographic references with measured\n   targets, R1 *features* (signature functions as shot ideas, plus model gaps). Reference video: `/analyze-youtube`,\n   then measure frames. Run stage 0.5 with the brief so budgets are in measured seconds.\n4. Open the study folder (THINKING.md, STATUS.md, research/, checkpoints/) and a FigJam board (`figjam-board.md`).\n**Measure** (`research-protocol.md` Measure and gate): a reference-coverage matrix (part × view × variant); a conflicts\nregister, each with how it will be decided; a targets table per light regime measured on references.\n**Gate.** Nature + lead element; variant table; matrix, register and targets; every hero part has ≥ 2 independent\nsources or a labelled estimate; a one-page brief (problem, object, ritual, promise). **Show.** The brief, the reference\nsheet, the nature sentence.\n\n## 0.5 · Probe the setup\n**Why.** Pick the best setup available, not an assumed one, and set the budgets everything is built to.\n**Do.**\n1. `python3 ~/.claude/skills/3d-product/scripts/probe_setup.py --out <study>/setup.json [--deep] [--bench]\n   [--priority realism|speed]`: reads `~/.config/3d-product/site.json` (example `scripts/site.example.json`) and probes\n   read-only in ~4–7 s: GPUs, Blender, Octane, Resolve or the numpy look chain, ffmpeg, nodes over ssh, shares, link.\n2. Read the recommendation: the finals path (Octane when a node has the add-on and a server and the brief needs light\n   through glass; Cycles otherwise), node, GPUs per frame, preview host and ladder, finishing host, storage, notes.\n3. Bench each rung once (the probe times one local clay frame; time the others into the setup notes), record the\n   user's per-project constraints, and write **`budget.json`** (`scripts/budget.example.json`; keys in\n   `scene-optimisation.md` §0). A node running another project's queue counts as missing. No node: all roles local.\n**Don't:** install, restart or kill anything to make a probe pass. **Gate** (`site-profile-example.md` Measure and\ngate): every role filled or marked missing; bench seconds and `budget.json` written. **Show.** Setup, seconds, budget.\n\n## 1 · Intention\n**Why.** The author's rule: \"overall intention should be first\". What the film is for and says decides the light, the scale, the\nsubjects and the story; every later composition and shot must serve it.\n**Do.** Write it at the top of THINKING.md; the shot list opens with it.\n1. **What the film is for and says:** audience and channel, the claim in one sentence (the product's nature as a film),\n   the feeling, how it ends, what it must never imply (the honesty filter, `environments.md` §1).\n2. **The story seed** (`shots-and-script.md` §2): the format, a logline, one line per act, the target length (planned\n   shots × the format's measured average shot length; 15 s ≈ 8 shots; a ~2 min ritual ≈ 25–30 shots).\n3. **The light arc:** named light states, one per shot; if time passes, a monotonic schedule on edit time (`lighting.md`\n   §9) with each transition marked by a shot (`transition-shots.md`).\n4. **The feature table** (`shots-and-script.md` §0): feature → the poses and product states that show it → whether the\n   model supports each → shot ideas. Gaps and stage-0 conflicts become stage-2 work items.\n5. A new, designed product: brief → design tokens → physics first (optics, caustics, OKLCH, Beer–Lambert;\n   `hard-surface.md`, `glass-light.md`).\n**Gate.** The intention fits a short paragraph; every feature has a supported pose or a named gap keyed to its shots.\n**Show.** ★ The intention, logline, light arc and feature table; the user may redirect.\n\n## 2 · Modelling\n**Why.** For a real product the photographs are the judge; a pixel offset is a model error until proven otherwise. The\ntessellation is what renders, and what is built here is carried by every later frame.\n**Do.** Measuring and the envelope may start with stage 0; detail budget, poses and hero tessellation wait for ★ 1.\n1. **Sources by authority** (`patent-to-model.md` §0): supplied CAD → the maker's drawings → press orthographics →\n   design patents → camera-solved photos and footage → judgement. One verified scale, `MEASURE.md`; build123d B-rep,\n   **one named solid per part**; overlay QA by HLR on every figure (median ≤ 0.4 mm, p90 ≤ 3 mm); specs you did not fit\n   must close. **Hold one source out** and validate on it.\n2. Detail from references (`reference-detailing.md`): D-tracks, patch part by part, variants as generator flags (each\n   exported and gated, never mixed); **camera-match** each useful photo (4–10 px rms); every number tagged with its\n   source; a labelled estimate (value ± uncertainty, the measurement that would settle it) where evidence ends.\n3. New products: representation by part type (`hard-surface.md`), the zebra tunnel on every hero surface.\n4. Moving parts as rigid groups posed about real axes, poses solved from constraints (scan, bisect, check the branch).\n   **The pose matrix** (`patent-to-model.md` §6): every group's poses × the others' states, plus every pose the shot\n   list adds; residuals, clearances, designed contact, carried parts at distance 0. Nothing floats.\n5. Secondary forms (`manufacturing-variation.md`): levels 0/1/2 as baked mesh data, level 0 default; propose a level\n   from a strip-light A/B; the user confirms it on FKL frames.\n6. **Keep it light while you build** (`patent-to-model.md` §7): tessellate by screen need (chord ≤ ¼ px at the part's\n   closest framing; glass ≤ 0.05 mm; unseen faces coarse), instance repeats, static parts static (modifiers applied, no\n   shape keys or drivers), UVs at build with prints in their own UV layer, one rest pose + a pivots file, collections\n   by role. **Publish one engine-agnostic master per version** (§8): manifest, validation report, importer.\n**Measure** (`patent-to-model.md` Measure and gate; `hard-surface.md` §2b): overlay and camera-match rms, held-out\nresidual, size gate, **mesh QA** (normal error p99 ≤ 0.5°, slivers < 5 % on gloss, no leaning poles), overlap volume\nper part pair (declared embeds listed), the pose matrix, a weight line against `budget.json`.\n**Gate.** 0 undeclared overlaps in every matrix cell (absolute on a first build; \"no new\" only between versions);\nresiduals and clearances in tolerance; contact where designed; mesh QA clean; every variant gated; weight in budget or\neach outlier decided. **Show.** Overlay and photo-match sheets (private if they hold user photos), fix crops, the weight.\n\n## 3 · Materials and textures\n**Why.** Realism is light, not texture; but every component must still be the right physical material, as designed,\nat a cost the final engine can carry.\n**Do.** (`reference-detailing.md` §6, §6b)\n1. Measure each part on the photos (colour lit/shadow, highlight width, texture rms and feature size at a known mm/px),\n   then **calibrate on swatches** under the photo's light, one variable per swatch, **passed by number** (grazing and\n   head-on inside the photo's spread).\n2. **Audit every identifiable component** (→ `MATERIAL_AUDIT.md`), props too. Where a reference frame exists, **audit\n   by patch ratios** (render/reference, scene-linear, same look) and diagnose each miss as environment, light or\n   material before changing anything.\n3. **Albedo from a cited source or a measured photo mean**, never a name or a brightening chain (kit libraries measured\n   2–3× off both ways). Judge every mottle and bump at the **closest planned framing**, two seeds.\n4. Intent, not age: separate design finish from wear; age layer `dust=0` by default.\n5. Prints and labels traced from photos, not drawn, mapped through the print UV layer; relief for macro-visible marks.\n   New graphics: `graphics-labels.md`. Patterned materials follow the object's construction (per-part UVs by the real\n   pattern direction, true scale, consecutive leaves; stripe-card and shimmer checks).\n6. **Keep it light** (§6b): texture size by role, greyscale maps single-channel, procedurals from a few shared\n   parameterised groups (measured: 124 distinct converted shaders → 29 shared cut sampling ~25 %), bake what the final\n   engine converts badly, emission only where a light is meant.\n7. **Silhouette detail is displacement** (brick, stone, tile at corners): a bump never changes an outline; derive the\n   map from the albedo, judge it at the corner in the shot's light (engine settings: `/octane`, if installed); record it in the realism manifest.\n8. Glass: every transparent layer listed and checked per light state; roughness is a per-state trade (`glass-light.md`\n   §5). **Don't:** a Base Color tint on glass (use volume absorption).\n**Measure** (`reference-detailing.md` Measure and gate): swatches, patch ratios, albedo vs target, the two-seed check,\nthe glass layer list, a **material cost line** (texture MB, distinct procedural graphs, glass layers, emitters).\n**Gate.** Patches within ~±10 % or a written cause; albedo within ~×1.3 of target; every component checked in writing.\nA material change after stage 5 re-runs the light-state sheet. **Show.** Swatch and audit sheets with their numbers.\n\n## 4 · Environment: location or studio\n**Why.** A set that can't explain itself reads as CG; the product without its system breaks causality faster than any\nmaterial flaw. A set built heavy can't be trimmed light later: the weight is in what the camera and reflections see.\n**Choose the branch** (claim first, `environments.md` §1): **LOCATION** when the claim is the product in its life (a\nfilm whose light marks time, a storyboard in one place); **STUDIO** when it is the object alone (packshots, launch\nabstraction, glass and optics demos); both → build the location, shoot studio sets from the same model; **NATURE** →\n**/3d-nature**, then stage 5.\n**LOCATION** (`alive-environments.md`, every time, even for \"just add an environment\"):\n1. The set bible: who, what just happened, the time stack, region, palette lock, 3–5 materials, exclusions, a wear map;\n   orient the room for the light you want. Research paired with measured refe"
+    },
+    "whenToUse": [
+      "需要应用这个 Skill 的方法时",
+      "希望把方法转换为可复用案例时"
+    ],
+    "workflow": [
+      "理解用户目标",
+      "按 Skill 方法完成任务",
+      "检查并交付结果"
+    ],
+    "outputs": [
+      "结构化方法说明",
+      "可复制的案例 Prompt"
+    ],
+    "dependencies": [],
+    "riskNotes": [
+      "原 Skill 包含 Shell 或命令执行说明；站内仅解析内容，不执行原始命令。"
+    ],
+    "cases": [
+      {
+        "id": "3d-product-3d-product-1",
+        "title": "3d-product 案例 1",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 3d-product 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      },
+      {
+        "id": "3d-product-3d-product-2",
+        "title": "3d-product 案例 2",
+        "summary": "使用原 Skill 的核心工作流解决一个具体问题。",
+        "input": "描述你的目标、对象和限制条件。",
+        "prompt": "请使用 3d-product 的方法完成这个任务，并展示关键步骤与最终结果。",
+        "output": "结构化结果与下一步建议",
+        "executionMode": "structured"
+      }
+    ],
+    "source": {
+      "repository": "visualxintelligence/motion-tools-and-skills",
+      "skillPath": "skills/3d-product/SKILL.md",
+      "githubUrl": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
+      "skillsShUrl": "https://skills.sh/visualxintelligence/motion-tools-and-skills/3d-product",
+      "license": "MIT",
+      "commit": "f8cb410068a077f019eb6780e635dbce2902cb5a",
+      "installs": 29,
+      "contentHash": "f1846e3b8bcf39d30e2d7bc1c3ae3849b2b142ed7b792cc2b679ccaab941836c"
     }
   }
 ]

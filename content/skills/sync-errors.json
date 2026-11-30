@@ -136,6 +136,10 @@
     "message": "SKILL.md changed or content missing but AI_GATEWAY_API_KEY is unavailable for Chinese re-enrichment"
   },
   {
+    "source": "google-labs-code/stitch-skills@taste-design",
+    "message": "SKILL.md changed or content missing but AI_GATEWAY_API_KEY is unavailable for Chinese re-enrichment"
+  },
+  {
     "source": "expo/skills@expo-design-system",
     "message": "SKILL.md changed or content missing but AI_GATEWAY_API_KEY is unavailable for Chinese re-enrichment"
   },
@@ -172,11 +176,11 @@
     "message": "SKILL.md changed or content missing but AI_GATEWAY_API_KEY is unavailable for Chinese re-enrichment"
   },
   {
-    "source": "skills-shell/superpowers@prompt-engineering",
-    "message": "声明依赖被排除的产品或平台：gemini"
+    "source": "weiduhezi/trackbox-ai@trackbox-gpt-image-prompting",
+    "message": "Missing a recognized source license"
   },
   {
-    "source": "codepawl/creator-generalist@edit-video",
-    "message": "声明依赖被排除的产品或平台：capcut"
+    "source": "jakeschincariol/video-production-skills@hyperframes-core",
+    "message": "Missing a recognized source license"
   }
 ]
