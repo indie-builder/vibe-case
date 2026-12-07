@@ -366,7 +366,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/visual-hierarchy",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 3238,
+      "installs": 3388,
       "contentHash": "ac1d1d993f4ea681a09a158d65f935acc4b0ffe41fef1e358c3952c524725205"
     }
   },
@@ -439,7 +439,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/journey-map",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2727,
+      "installs": 2845,
       "contentHash": "8462a826ddc0ae73cc43e7dbcfe8f9e243a37158ae9e0804b587a1b6eb85d43f"
     }
   },
@@ -586,7 +586,7 @@
       "skillsShUrl": "https://skills.sh/product-on-purpose/pm-skills/develop-design-rationale",
       "license": "Apache-2.0",
       "commit": "152b175181a7ccba13a46fb1bc6cbcf662ef1dc2",
-      "installs": 865,
+      "installs": 878,
       "contentHash": "853395279e4da6fc4fbbb305544be7b28f65cfb7c24f1b6d558ec07610e99f88"
     }
   },
@@ -661,7 +661,7 @@
       "skillsShUrl": "https://skills.sh/kylezantos/design-motion-principles/design-motion-principles",
       "license": "MIT",
       "commit": "7803a7ccd656281447cf11b9fcc228163bc2e896",
-      "installs": 15648,
+      "installs": 16225,
       "contentHash": "599f42dbf011df38f3fcaf1497533af447d91cf97443b92439455af103c25b2e"
     }
   },
@@ -734,7 +734,7 @@
       "skillsShUrl": "https://skills.sh/iart-ai/motion-design-skills/beat-sync-editing",
       "license": "MIT",
       "commit": "3110f145d92bfbb0d3da88940de6c50225b79bf7",
-      "installs": 7910,
+      "installs": 9651,
       "contentHash": "92118cd6a5821974aa084a9838f263b46ee65fa1f48aaded8e676861f8c2de28"
     }
   },
@@ -909,7 +909,7 @@
       "skillsShUrl": "https://skills.sh/agentara/skills/video-poster-design",
       "license": "MIT",
       "commit": "fbf6496604ff393c8919911ef9596cc2bfaf59b1",
-      "installs": 278,
+      "installs": 282,
       "contentHash": "4441cdbac4128fb00d8201fa9086e7eb100685e7b5dbc992de6d094947ce8370"
     }
   },
@@ -1079,7 +1079,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/critique-visual-hierarchy",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2748,
+      "installs": 2895,
       "contentHash": "e9c210156b5cd6c049922c0ca2ab65dbed96bc3c2d2bfaa0b4b1ea47c89ec4b1"
     }
   },
@@ -2228,7 +2228,7 @@
       "skillsShUrl": "https://skills.sh/phuryn/pm-skills/customer-journey-map",
       "license": "MIT",
       "commit": "a372bee16dc2275e26078ca70a2eb7614ea316f7",
-      "installs": 3489,
+      "installs": 3583,
       "contentHash": "656c0e16318b3b24870065a8eabb8a116b72e47c167472836ce76ea97ec5c75e"
     }
   },
@@ -3011,7 +3011,7 @@
       "skillsShUrl": "https://skills.sh/dylantarre/animation-principles/web-motion-design",
       "license": "MIT",
       "commit": "747c656abe3b3b155552acb24efa2234aa8027fb",
-      "installs": 1580,
+      "installs": 1629,
       "contentHash": "5fd447db3456a1f986850d9cc6caba0c9c800e8161f57faede53c91fa458b194"
     }
   },
@@ -3151,7 +3151,7 @@
       "skillsShUrl": "https://skills.sh/iart-ai/motion-design-skills/animation-principles",
       "license": "MIT",
       "commit": "3110f145d92bfbb0d3da88940de6c50225b79bf7",
-      "installs": 8010,
+      "installs": 9754,
       "contentHash": "21637766f8ae115f427ab086ec903106b3dfa5eac7fdf05d9926e4b557bff892"
     }
   },
@@ -5095,7 +5095,7 @@
       "skillsShUrl": "https://skills.sh/dammyjay93/interface-design/interface-design",
       "license": "MIT",
       "commit": "890d9295acdaf57891a20dc2499abfb4b8529784",
-      "installs": 35573,
+      "installs": 36729,
       "contentHash": "720b31a31276e899fbe3006a33cbfeaceb77a73ba4c27b80d29afd38c8b7b208"
     }
   },
@@ -5167,7 +5167,7 @@
       "skillsShUrl": "https://skills.sh/wshobson/agents/visual-design-foundations",
       "license": "MIT",
       "commit": "47a5dbc3f9c2661c6afb13638f80d4a4d4449040",
-      "installs": 14794,
+      "installs": 15019,
       "contentHash": "0c6970d14f5d5df55c63d1be995205d140489e2d0c39896657fabee6f6a5df84"
     }
   },
@@ -5239,7 +5239,7 @@
       "skillsShUrl": "https://skills.sh/wondelai/skills/refactoring-ui",
       "license": "MIT",
       "commit": "c172996495bed0fcd26896a9416b2093fd7073f0",
-      "installs": 11246,
+      "installs": 11867,
       "contentHash": "d10d15b81aa00f427811741d83ac2bb918aabfae3d4489c751615bdf85e1674c"
     }
   },
@@ -5313,7 +5313,7 @@
       "skillsShUrl": "https://skills.sh/julianoczkowski/designer-skills/information-architecture",
       "license": "Apache-2.0",
       "commit": "fb1f006ba08fb79b424a14844e288bc7a9ddb8a7",
-      "installs": 6506,
+      "installs": 6644,
       "contentHash": "7aad60e5568df242c31c7355543b61e6b65f4d592a5fa3f27a32760826d309e5"
     }
   },
@@ -6525,7 +6525,7 @@
       "skillsShUrl": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/design-system",
       "license": "MIT",
       "commit": "91c193ac059b487d13ce535c7015b021eb71c841",
-      "installs": 62395,
+      "installs": 66997,
       "contentHash": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511"
     }
   },
@@ -7036,7 +7036,7 @@
       "skillsShUrl": "https://skills.sh/wondelai/skills/lean-ux",
       "license": "MIT",
       "commit": "0dea03f507c913801c94516e352e6859116a02d5",
-      "installs": 6226,
+      "installs": 6452,
       "contentHash": "4fe0a10132650ad36bc79676b12c8f58b19035a40ac6587c864387d0f808cf04"
     }
   },
@@ -7108,7 +7108,7 @@
       "skillsShUrl": "https://skills.sh/content-designer/ux-writing-skill/ux-writing",
       "license": "MIT",
       "commit": "a9fba5244645fba26361e15eddb65fd1fec2c87f",
-      "installs": 3548,
+      "installs": 3750,
       "contentHash": "67dda2a5ba7e26f69860e1018a37068ca201735ff8ae98199c143138d91b4550"
     }
   },
@@ -7395,7 +7395,7 @@
       "skillsShUrl": "https://skills.sh/davila7/claude-code-templates/ux-researcher-designer",
       "license": "MIT",
       "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
-      "installs": 1352,
+      "installs": 1355,
       "contentHash": "91e8bcdfd205e3bd954632b7095f8b75ba4f96eef9191771c7e9f7ebaee15c07"
     }
   },
@@ -7677,7 +7677,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/user-flow-diagram",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 3074,
+      "installs": 3212,
       "contentHash": "8615b5e64647148b01161f736c9c5f44c2f7484d1b2ff5fe328d07ccdf538449"
     }
   },
@@ -7747,7 +7747,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/experience-map",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2615,
+      "installs": 2718,
       "contentHash": "82eaefeace2ad5e5da0848dc25a4d0de3955e72b9e632a48bf2f1609938e7049"
     }
   },
@@ -7889,7 +7889,7 @@
       "skillsShUrl": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/banner-design",
       "license": "MIT",
       "commit": "d95bdf56698277f3b83d034317984e33e683c66a",
-      "installs": 58588,
+      "installs": 62961,
       "contentHash": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4"
     }
   },
@@ -8029,7 +8029,7 @@
       "skillsShUrl": "https://skills.sh/richhemsley3/claude-design-skills/product-designer",
       "license": "MIT",
       "commit": "1185d0d84974eaed6e927b953243c96754de02b6",
-      "installs": 57,
+      "installs": 62,
       "contentHash": "168098b382e4f300e1329811cafdbf642a1b5884105cdd5b4e636aa5d9e8ce25"
     }
   },
@@ -8101,7 +8101,7 @@
       "skillsShUrl": "https://skills.sh/hktitan/duolingo/duo-design",
       "license": "MIT",
       "commit": "22e1cb4e99d3e4814c0ede3466d5c49aba70d806",
-      "installs": 78,
+      "installs": 82,
       "contentHash": "5fa8d48087d5b93ab57eab65b01691512e0ceff4f89a21493c3782f619eb69cf"
     }
   },
@@ -8171,7 +8171,7 @@
       "skillsShUrl": "https://skills.sh/owl-listener/designer-skills/motion-system",
       "license": "MIT",
       "commit": "5d255536fd7a909d6e40b5a59d0b97e4bda3502a",
-      "installs": 2409,
+      "installs": 2523,
       "contentHash": "fda71131019ef7bac3a009c754a8283677b94362fc85f46bc2e1a5ce9a63d51e"
     }
   },
@@ -8241,7 +8241,7 @@
       "skillsShUrl": "https://skills.sh/dylantarre/animation-principles/presentations",
       "license": "MIT",
       "commit": "747c656abe3b3b155552acb24efa2234aa8027fb",
-      "installs": 808,
+      "installs": 847,
       "contentHash": "873fe71fb258d81effffa7332c61896e6a941c2c3c725df0841537c2fb2626b9"
     }
   },
@@ -8389,7 +8389,7 @@
       "skillsShUrl": "https://skills.sh/calesthio/generative-media-skills/editing-montage",
       "license": "MIT",
       "commit": "d5daa8a23514c2e5b0ef1c9ac6874db632fb7ae7",
-      "installs": 534,
+      "installs": 615,
       "contentHash": "c1cc77a249f5607d11ab4b562a3982dfc61583a5f79dfbcc3755550fcc5cfe1a"
     }
   },
@@ -8461,7 +8461,7 @@
       "skillsShUrl": "https://skills.sh/vibegameengine/video-motion-craft/video-motion-craft",
       "license": "MIT",
       "commit": "c17ab30ee376379c84d84315b886ae4282d7a96c",
-      "installs": 66,
+      "installs": 99,
       "contentHash": "8153bcbec5ffce753093fe17932d11ca10417e137cbe095d3fe818fe1d1d25e4"
     }
   },
@@ -8749,7 +8749,7 @@
       "skillsShUrl": "https://skills.sh/onewave-ai/claude-skills/hyperframes-ad-director",
       "license": "MIT",
       "commit": "d3d09f3b8be156acb5650631448c5cd1e4d2bbf4",
-      "installs": 206,
+      "installs": 217,
       "contentHash": "7992d6a155b90a1d10237cdfed94712da6f8010608ad7c6f5621e472eaf08315"
     }
   },
@@ -8968,7 +8968,7 @@
       "skillsShUrl": "https://skills.sh/aicodedecode/awesome-muse-skills/storyboard-artist",
       "license": "MIT",
       "commit": "cd8831171b2716193633c50d3dcd52ec9ef1d0be",
-      "installs": 17,
+      "installs": 18,
       "contentHash": "0f96c8a437715c721034cd04bc763c04723ea6e524daf5a5e7a8beaf3cf86aa7"
     }
   },
@@ -9112,7 +9112,7 @@
       "skillsShUrl": "https://skills.sh/aaron-he-zhu/aaron-marketing-skills/launch-asset-packager",
       "license": "Apache-2.0",
       "commit": "0d0dabf0d130cc77f66ff6bdebe698d36060335e",
-      "installs": 1180,
+      "installs": 1215,
       "contentHash": "9e6e888d7378e857561bc6100211c3184d1d59f3606f8c4199084a0f171aac02"
     }
   },
@@ -9184,7 +9184,7 @@
       "skillsShUrl": "https://skills.sh/hmzbo/animation-skills/remotion",
       "license": "MIT",
       "commit": "42dd41ec0b700999d2d013f19affa3c72333f265",
-      "installs": 56,
+      "installs": 83,
       "contentHash": "99e19f7249b6ab42ac038f28f7e13686e122f91c8ab2d54a53701eb49eafc159"
     }
   },
@@ -9258,7 +9258,7 @@
       "skillsShUrl": "https://skills.sh/julianoczkowski/designer-skills/design-review",
       "license": "Apache-2.0",
       "commit": "b56809d6f7780368a598c1078cbabdfa683aba88",
-      "installs": 6000,
+      "installs": 6249,
       "contentHash": "009a4312e410d76d35c01ce61996ca2ac3908434d5bed85ae7333be8c0dd7589"
     }
   },
@@ -9330,7 +9330,7 @@
       "skillsShUrl": "https://skills.sh/ukvalley/video-editing-skills/cinematic-reel",
       "license": "Apache-2.0",
       "commit": "3e5cb2e6f3aa39cf62ca53a11cfe33f967e93813",
-      "installs": 17,
+      "installs": 18,
       "contentHash": "28a20baf1b66ca8ad154733527d23aa05cd3b4eb9ead9a2f6ce11e037039fabe"
     }
   },
@@ -9400,7 +9400,7 @@
       "skillsShUrl": "https://skills.sh/skillmedev/motion-video-direction/video-storyboard",
       "license": "MIT",
       "commit": "7b6bc15d11e92177dc5b93f100feae9d1e0f9a89",
-      "installs": 33,
+      "installs": 38,
       "contentHash": "4ee11ef202a7efe6af4c186a37fcbe51861a88588401273bdb79922db553a608"
     }
   },
@@ -9465,7 +9465,7 @@
       "skillsShUrl": "https://skills.sh/nexu-io/open-design/poster-hero",
       "license": "Apache-2.0",
       "commit": "e6da01e998d3ddbb3b3a51c44c0864be2ca87f6c",
-      "installs": 3113,
+      "installs": 3207,
       "contentHash": "77a1839c78352c42ecb6a9dab916aff6efcf40e69ebe74836c4ca4c370b2a206"
     }
   },
@@ -9679,7 +9679,7 @@
       "skillsShUrl": "https://skills.sh/illyism/seo-skills/customer-journey",
       "license": "MIT",
       "commit": "77c0febc9b675a19661550151839a55166c01f39",
-      "installs": 1345,
+      "installs": 1470,
       "contentHash": "8773ef59598a698f82dd9e9d044da52e1d090a108acd2c505a123cc96695f683"
     }
   },
@@ -9751,7 +9751,7 @@
       "skillsShUrl": "https://skills.sh/prateekiiitg56/video-editing-skills/beat-sync",
       "license": "MIT",
       "commit": "9ddbe4f9df4391a6ee496e1814778154fa12b0bc",
-      "installs": 10,
+      "installs": 14,
       "contentHash": "3539415dd2bb63af13b45b520644283a281622254e01fb7420944da18213f218"
     }
   },
@@ -9823,7 +9823,7 @@
       "skillsShUrl": "https://skills.sh/visualxintelligence/motion-tools-and-skills/3d-product",
       "license": "MIT",
       "commit": "f8cb410068a077f019eb6780e635dbce2902cb5a",
-      "installs": 29,
+      "installs": 45,
       "contentHash": "f1846e3b8bcf39d30e2d7bc1c3ae3849b2b142ed7b792cc2b679ccaab941836c"
     }
   }
